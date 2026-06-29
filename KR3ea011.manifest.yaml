@@ -1,0 +1,413 @@
+canonical_identifier: bkk:krp/KR3ea011/v1
+canonical_location: https://kanripo.org/bkk/KR3ea011/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 讀素問鈔
+  identifiers:
+    krp: KR3ea011
+  tags:
+    kr-categories: KR3ea
+    tls-dates: dat04310
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ea011.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR3ea011_000.yaml, hash: 'sha256:cb490d9ff455cbdfe6b6ea4882fe81fb248860770e0acf92ea2e341b8d58ecf5'}
+  - {seq: 1, filename: KR3ea011_001.yaml, hash: 'sha256:24641dcccfaef7f3e1c1a6e3537e44e707324f3a2cb3db24d901d35c7dfaf4e4'}
+  - {seq: 2, filename: KR3ea011_002.yaml, hash: 'sha256:7e3974f90fe77ecda669bf90a26312a497ce5e6028c77b18117e18a70ad6b4f0'}
+  - {seq: 3, filename: KR3ea011_003.yaml, hash: 'sha256:6524ba8a7749797266979b034f01198c3ceb5f3f8010a820b49b1f4697f4865c'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3ea011_000.markers.yaml, hash: 'sha256:58f042eb22bf2d47a5b1a98207b189339ef1df5fc7f041d749e551aaa3fbb896'}
+  - {seq: 1, role: markers, filename: assets/KR3ea011_001.markers.yaml, hash: 'sha256:76c57cf8fd00bdddd1c1b858b538733aa70f691b59a251cb7d33b6497c44e6b0'}
+  - {seq: 2, role: markers, filename: assets/KR3ea011_002.markers.yaml, hash: 'sha256:c40d831b3ac67061f1225e1751107be81b01ab99092983f5779fe1713f1a266b'}
+  - {seq: 3, role: markers, filename: assets/KR3ea011_003.markers.yaml, hash: 'sha256:2c90a1dea76553ec30f30e9319e79e54ddd8a0c2997ca29dfacbc33d9f0b9439'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ea011_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 243
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ea011_jc_000-d3.h1s1
+    span:
+    - body
+    - 0
+    - 524
+  label: 石山先生自贊
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ea011_jc_001-d4.h1s1
+    span:
+    - body
+    - 0
+    - 3276
+  label: 卷上之一
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ea011_jc_001-d4d4
+    span:
+    - body
+    - 93
+    - 3276
+  label: 藏象
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ea011_jc_001-d5.h1s1
+    span:
+    - body
+    - 3276
+    - 10060
+  label: 卷上之二
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ea011_jc_001-d5d2
+    span:
+    - body
+    - 3280
+    - 10060
+  label: 經度
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ea011_jc_001-d5.d2d6
+    span:
+    - body
+    - 6534
+    - 7007
+  label: 肺經
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ea011_jc_001-d5.d2d7
+    span:
+    - body
+    - 7007
+    - 7215
+  label: 大腸經
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ea011_jc_001-d5.d2d8
+    span:
+    - body
+    - 7215
+    - 7579
+  label: 胃脈
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ea011_jc_001-d5.d2d9
+    span:
+    - body
+    - 7579
+    - 7724
+  label: 脾經
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ea011_jc_001-d5.d2d10
+    span:
+    - body
+    - 7724
+    - 7887
+  label: 心經
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ea011_jc_001-d5.d2d11
+    span:
+    - body
+    - 7887
+    - 8049
+  label: 小腸經
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ea011_jc_001-d5.d2d12
+    span:
+    - body
+    - 8049
+    - 8317
+  label: 膀胱經
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ea011_jc_001-d5.d2d13
+    span:
+    - body
+    - 8317
+    - 8497
+  label: 腎經
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ea011_jc_001-d5.d2d14
+    span:
+    - body
+    - 8497
+    - 8675
+  label: 心包經
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ea011_jc_001-d5.d2d15
+    span:
+    - body
+    - 8675
+    - 8935
+  label: 三焦經
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ea011_jc_001-d5.d2d16
+    span:
+    - body
+    - 8935
+    - 9521
+  label: 膽經
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ea011_jc_001-d5.d2d17
+    span:
+    - body
+    - 9521
+    - 9760
+  label: 肝經
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ea011_jc_001-d5.d2d18
+    span:
+    - body
+    - 9760
+    - 9895
+  label: 督脈
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ea011_jc_001-d5.d2d19
+    span:
+    - body
+    - 9895
+    - 10060
+  label: 任脈
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ea011_jc_001-d6.h1s1
+    span:
+    - body
+    - 10060
+    - 19355
+  label: 卷上之三
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ea011_jc_001-d6d2
+    span:
+    - body
+    - 10064
+    - 19355
+  label: 脈候
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ea011_jc_001-d7.h1s1
+    span:
+    - body
+    - 19355
+    - 46306
+  label: 卷上之四
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ea011_jc_001-d7d2
+    span:
+    - body
+    - 19359
+    - 46306
+  label: 病能病之形能也王注內作病形也
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ea011_jc_002-d8.h1s1
+    span:
+    - body
+    - 0
+    - 26526
+  label: 卷中
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3ea011_jc_002-d8d2
+    span:
+    - body
+    - 2
+    - 2484
+  label: 攝生
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ea011_jc_002-d8d3
+    span:
+    - body
+    - 2484
+    - 17268
+  label: 論治
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ea011_jc_002-d8d4
+    span:
+    - body
+    - 17268
+    - 20232
+  label: 色診
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ea011_jc_002-d8d5
+    span:
+    - body
+    - 20232
+    - 26526
+  label: 針刺
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ea011_jc_003-d9.h1s1
+    span:
+    - body
+    - 0
+    - 3431
+  label: 卷下之一
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3ea011_jc_003-d9d2
+    span:
+    - body
+    - 4
+    - 3431
+  label: 陰陽
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ea011_jc_003-d10.h1s1
+    span:
+    - body
+    - 3431
+    - 4787
+  label: 卷下之二
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3ea011_jc_003-d10d2
+    span:
+    - body
+    - 3435
+    - 4787
+  label: 標本
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ea011_jc_003-d11.h1s1
+    span:
+    - body
+    - 4787
+    - 20442
+  label: 卷下之三
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3ea011_jc_003-d11d2
+    span:
+    - body
+    - 4791
+    - 20442
+  label: 運氣
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ea011_jc_003-d12.h1s1
+    span:
+    - body
+    - 20442
+    - 41084
+  label: 卷下之四
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3ea011_jc_003-d12d2
+    span:
+    - body
+    - 20446
+    - 33709
+  label: 匯萃
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ea011_jc_003-d12d3
+    span:
+    - body
+    - 33709
+    - 41084
+  label: 補遺
+  type: section
+  level: 2
+hash: sha256:285a338068f9b225aaf3abd67a748b7cbcd9fa20ee746dad926f1b6db39cf817
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
