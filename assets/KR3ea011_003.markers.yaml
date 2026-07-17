@@ -1417,6 +1417,7 @@ markers:
   - {type: 'tls:seg-end', offset: 16750, content: '', id: KR3ea011_jc_003-d11.d2.p4s260_end, seg_type: comm}
   - {type: 'tls:seg', offset: 16750, content: '', id: KR3ea011_jc_003-d11.d2.p4s261}
   - {type: punctuation, offset: 16760, content: (, id: KR3ea011_jc_003-bkkpn477}
+  - {type: voice, offset: 16760, length: 2, name: note, id: n1}
   - {type: punctuation, offset: 16762, content: ), id: KR3ea011_jc_003-bkkpn478}
   - {type: 'tls:seg-start', offset: 16987, content: '', id: KR3ea011_jc_003-d11.d2.p4s262, seg_type: comm, member_ids: [KR3ea011_jc_003-d11.d2.p4s262]}
   - {type: 'tls:seg', offset: 16987, content: '', id: KR3ea011_jc_003-d11.d2.p4s262}
@@ -1664,6 +1665,7 @@ markers:
   - {type: 'tls:seg-end', offset: 19619, content: '', id: KR3ea011_jc_003-d11.d2.p4s340_end, seg_type: comm}
   - {type: 'tls:seg', offset: 19619, content: '', id: KR3ea011_jc_003-d11.d2.p4s341}
   - {type: punctuation, offset: 19630, content: (, id: KR3ea011_jc_003-bkkpn562}
+  - {type: voice, offset: 19630, length: 2, name: note, id: n2}
   - {type: punctuation, offset: 19632, content: ), id: KR3ea011_jc_003-bkkpn563}
   - {type: 'tls:seg-start', offset: 19641, content: '', id: KR3ea011_jc_003-d11.d2.p4s342, seg_type: comm, member_ids: [KR3ea011_jc_003-d11.d2.p4s342]}
   - {type: 'tls:seg', offset: 19641, content: '', id: KR3ea011_jc_003-d11.d2.p4s342}
@@ -3868,6 +3870,7 @@ markers:
   - {type: punctuation, offset: 38388, content: ○, id: KR3ea011_jc_003-bkkpn1341}
   - {type: substitution, offset: 38388, original: 屍, replacement: 尸, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16180}}
   - {type: punctuation, offset: 38415, content: (, id: KR3ea011_jc_003-bkkpn1342}
+  - {type: voice, offset: 38415, length: 2, name: note, id: n3}
   - {type: punctuation, offset: 38417, content: ), id: KR3ea011_jc_003-bkkpn1343}
   - {type: substitution, offset: 38433, original: 屍, replacement: 尸, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16180}}
   - {type: substitution, offset: 38438, original: 屍, replacement: 尸, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16180}}
@@ -4169,4 +4172,4 @@ markers:
   - {type: 'tls:seg-end', offset: 41084, content: '', id: KR3ea011_jc_003-d12.d3.p4s33_end, seg_type: comm}
   - {type: xml-element, offset: 41084, content: '', id: KR3ea011_jc_003-d12.d3p4_end, name: p, role: close, attrs: {'xml:id': KR3ea011_jc_003-d12.d3p4}}
   back: []
-hash: sha256:7c30e4cb0a3d1a88f021b797a35925e015e116cd7c2fe1b4ff65948848ce923a
+hash: sha256:d8003c63a39093846458403a2e32b11270bd71df9faf6fbe5711c75885bb90d4
